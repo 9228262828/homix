@@ -64,7 +64,7 @@ class AboutPage extends StatelessWidget {
                 ListTile(
                   leading: Icon(Icons.email_outlined),
                   title: Text('Support'),
-                  subtitle: Text('asgharjam321@gmail.com'),
+                  subtitle: Text('hammedspace4@gmail.com'),
                 ),
               ],
             ),

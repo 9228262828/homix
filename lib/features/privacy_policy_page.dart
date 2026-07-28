@@ -4,7 +4,7 @@ class PrivacyPolicyPage extends StatelessWidget {
   const PrivacyPolicyPage({super.key});
 
   static const String effectiveDate = 'July 2026';
-  static const String supportEmail = 'asgharjam321@gmail.com';
+  static const String supportEmail = 'hammedspace4@gmail.com';
 
   @override
   Widget build(BuildContext context) {
@@ -114,7 +114,7 @@ class PrivacyPolicyPage extends StatelessWidget {
             number: '16',
             title: 'Contact',
             body:
-                'For privacy questions, feedback or support, contact: asgharjam321@gmail.com',
+                'For privacy questions, feedback or support, contact: hammedspace4@gmail.com',
           ),
           SizedBox(height: 8),
           Text(
